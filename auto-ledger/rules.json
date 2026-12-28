@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "note": "모두의 자동 가계부 원격 알림 감지 규칙 (com.bbang.autoledger). 같은 id의 프리셋은 기본 내장 규칙을 덮어쓰고, 새 id는 추가됩니다. 개인정보 없음.",
+  "presets": [
+    {
+      "id": "wooricard",
+      "name": "우리카드",
+      "source": "우리카드",
+      "kind": "card",
+      "family": "woori",
+      "packages": [
+        "com.wooricard.smartapp",
+        "com.wooricard.wpay"
+      ],
+      "keywords": [
+        "우리카드",
+        "우리WON카드",
+        "우리 WON 카드"
+      ]
+    },
+    {
+      "id": "lottecard",
+      "name": "롯데카드",
+      "source": "롯데카드",
+      "kind": "card",
+      "family": "lotte",
+      "packages": [
+        "com.lcacApp",
+        "com.lottecard.app",
+        "com.lottemembers.android"
+      ],
+      "keywords": [
+        "롯데카드"
+      ]
+    },
+    {
+      "id": "samsungcard",
+      "name": "삼성카드",
+      "source": "삼성카드",
+      "kind": "card",
+      "family": "samsung",
+      "packages": [
+        "kr.co.samsungcard.mpocket",
+        "net.ib.android.smcard"
+      ],
+      "keywords": [
+        "삼성카드"
+      ]
+    },
+    {
+      "id": "kbcard",
+      "name": "KB국민카드",
+      "source": "KB국민카드",
+      "kind": "card",
+      "family": "kb",
+      "packages": [
+        "com.kbcard.cxh.appcard"
+      ],
+      "keywords": [
+        "KB국민카드",
+        "KB국민 카드",
+        "KB카드",
+        "KB Pay",
+        "KBPay",
+        "KB페이"
+      ]
+    },
+    {
+      "id": "shinhancard",
+      "name": "신한카드",
+      "source": "신한카드",
+      "kind": "card",
+      "family": "shinhan",
+      "packages": [
+        "com.shcard.smartpay",
+        "com.shinhancard.smartshinhan"
+      ],
+      "keywords": [
+        "신한카드",
+        "신한SOL페이",
+        "신한 SOL페이"
+      ]
+    },
+    {
+      "id": "hyundaicard",
+      "name": "현대카드",
+      "source": "현대카드",
+      "kind": "card",
+      "family": "hyundai",
+      "packages": [
+        "com.hyundaicard.appcard"
+      ],
+      "keywords": [
+        "현대카드"
+      ]
+    },
+    {
+      "id": "hanacard",
+      "name": "하나카드",
+      "source": "하나카드",
+      "kind": "card",
+      "family": "hana",
+      "packages": [
+        "com.hanaskcard.paycla",
+        "kr.co.hanamembers.hmscustomer"
+      ],
+      "keywords": [
+        "하나카드"
+      ]
+    },
+    {
+      "id": "nhcard",
+      "name": "NH농협카드",
+      "source": "NH농협카드",
+      "kind": "card",
+      "family": "nh",
+      "packages": [
+        "nh.smart.nhallonepay"
+      ],
+      "keywords": [
+        "NH농협카드",
+        "NH농협 카드",
+        "농협카드",
+        "NH카드"
+      ]
+    },
+    {
+      "id": "bccard",
+      "name": "BC·비씨카드",
+      "source": "BC카드",
+      "kind": "card",
+      "family": "bc",
+      "packages": [
+        "kvp.jjy.MispAndroid320"
+      ],
+      "keywords": [
+        "BC카드",
+        "비씨카드",
+        "페이북"
+      ]
+    },
+    {
+      "id": "kbbank",
+      "name": "KB국민은행 계좌",
+      "source": "KB국민은행 계좌",
+      "kind": "bank",
+      "family": "kb",
+      "packages": [
+        "com.kbstar.kbbank",
+        "com.kbstar.liivbank",
+        "com.kbstar.reboot"
+      ],
+      "keywords": [
+        "KB국민은행",
+        "KB 국민은행",
+        "국민은행",
+        "KB스타뱅킹"
+      ]
+    },
+    {
+      "id": "wooribank",
+      "name": "우리은행 계좌",
+      "source": "우리은행 계좌",
+      "kind": "bank",
+      "family": "woori",
+      "packages": [
+        "com.wooribank.smart.npib"
+      ],
+      "keywords": [
+        "우리은행"
+      ]
+    },
+    {
+      "id": "shinhanbank",
+      "name": "신한은행 계좌",
+      "source": "신한은행 계좌",
+      "kind": "bank",
+      "family": "shinhan",
+      "packages": [
+        "com.shinhan.sbanking",
+        "com.shinhan.smartcaremgr"
+      ],
+      "keywords": [
+        "신한은행",
+        "신한 SOL뱅크",
+        "신한SOL뱅크"
+      ]
+    },
+    {
+      "id": "hanabank",
+      "name": "하나은행 계좌",
+      "source": "하나은행 계좌",
+      "kind": "bank",
+      "family": "hana",
+      "packages": [
+        "com.hanabank.mzplatform"
+      ],
+      "keywords": [
+        "하나은행"
+      ]
+    },
+    {
+      "id": "nhbank",
+      "name": "NH농협은행 계좌",
+      "source": "NH농협은행 계좌",
+      "kind": "bank",
+      "family": "nh",
+      "packages": [
+        "com.nh.cashcardapp"
+      ],
+      "keywords": [
+        "NH농협은행",
+        "NH농협 은행",
+        "농협은행",
+        "올원뱅크",
+        "NH올원뱅크"
+      ]
+    },
+    {
+      "id": "ibkbank",
+      "name": "IBK기업은행 계좌",
+      "source": "IBK기업은행 계좌",
+      "kind": "bank",
+      "family": "ibk",
+      "packages": [],
+      "keywords": [
+        "IBK기업은행",
+        "IBK 기업은행",
+        "기업은행",
+        "IBK"
+      ]
+    },
+    {
+      "id": "kakaobank",
+      "name": "카카오뱅크 계좌",
+      "source": "카카오뱅크 계좌",
+      "kind": "bank",
+      "family": "kakao",
+      "packages": [
+        "com.kakaobank.channel"
+      ],
+      "keywords": [
+        "카카오뱅크"
+      ]
+    },
+    {
+      "id": "kbank",
+      "name": "케이뱅크 계좌",
+      "source": "케이뱅크 계좌",
+      "kind": "bank",
+      "family": "kbank",
+      "packages": [
+        "com.kbankwith.smartbank"
+      ],
+      "keywords": [
+        "케이뱅크"
+      ]
+    },
+    {
+      "id": "tossbank",
+      "name": "토스뱅크 계좌",
+      "source": "토스뱅크 계좌",
+      "kind": "bank",
+      "family": "toss",
+      "packages": [],
+      "keywords": [
+        "토스뱅크"
+      ]
+    },
+    {
+      "id": "naverpay",
+      "name": "네이버페이",
+      "source": "네이버페이",
+      "kind": "pay",
+      "family": "naver",
+      "packages": [
+        "com.naverfin.payapp",
+        "com.nhn.android.search"
+      ],
+      "keywords": [
+        "네이버페이"
+      ]
+    },
+    {
+      "id": "kakaopay",
+      "name": "카카오페이",
+      "source": "카카오페이",
+      "kind": "pay",
+      "family": "kakao",
+      "packages": [
+        "com.kakaopay.app"
+      ],
+      "keywords": [
+        "카카오페이"
+      ]
+    },
+    {
+      "id": "toss",
+      "name": "토스",
+      "source": "토스",
+      "kind": "pay",
+      "family": "toss",
+      "packages": [
+        "viva.republica.toss"
+      ],
+      "keywords": [
+        "토스페이",
+        "토스"
+      ]
+    },
+    {
+      "id": "samsungpay",
+      "name": "삼성페이",
+      "source": "삼성페이",
+      "kind": "pay",
+      "family": "samsung",
+      "packages": [
+        "com.samsung.android.spay",
+        "com.samsung.android.spaylite"
+      ],
+      "keywords": [
+        "삼성페이"
+      ]
+    },
+    {
+      "id": "sms",
+      "name": "문자(SMS) 결제 문자",
+      "source": "SMS",
+      "kind": "etc",
+      "family": "",
+      "packages": [
+        "com.samsung.android.messaging",
+        "com.google.android.apps.messaging"
+      ],
+      "keywords": []
+    }
+  ],
+  "ignoreKeywords": [
+    "광고",
+    "(광고)",
+    "이벤트",
+    "혜택",
+    "쿠폰",
+    "할인 안내",
+    "할인쿠폰",
+    "프로모션",
+    "무이자",
+    "포인트 적립 안내",
+    "설문",
+    "뉴스레터",
+    "응모",
+    "승인거절",
+    "승인 거절",
+    "취소예정",
+    "취소 예정",
+    "자동구매확정",
+    "구매확정",
+    "쿠키 대여",
+    "쿠키 사용",
+    "대여 완료",
+    "이용대금명세서",
+    "명세서 작성",
+    "명세서 확정",
+    "결제예정금액 안내",
+    "포인트 적립",
+    "적립 예정",
+    "리뷰 작성"
+  ]
+}
