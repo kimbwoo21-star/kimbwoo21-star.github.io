@@ -65,7 +65,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
 </nav>
 
 <section id="top">
-  <p>「Snappy」(이하 “앱”)는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 및 Google Play 정책을 준수합니다. 앱은 회원가입·로그인이 없고, 개발자의 서버에 개인정보나 금융 정보를 수집·저장하지 않습니다. 이 방침은 앱이 어떤 정보를 어떤 방식으로 처리하는지 안내합니다.</p>
+  <p>「Snappy」(이하 “앱”)는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 및 Google Play 정책을 준수합니다. 앱은 회원가입·로그인이 없고, 개발자의 서버에 개인정보나 금융 정보를 수집하거나 영구 보관하지 않습니다. 이 방침은 앱이 어떤 정보를 어떤 방식으로 처리하는지 안내합니다.</p>
   <div class="ok">Snappy는 수집하는 개인정보가 없습니다. 100% 기기 내 저장.</div>
 </section>
 
@@ -74,7 +74,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <ul>
     <li><b>수집 없음</b> — 앱은 회원가입·로그인 절차가 없으며, 이름·전화번호·이메일·주소·계좌번호·카드번호 등 이용자를 식별할 수 있는 개인정보를 수집하지 않습니다.</li>
     <li><b>기기 내 저장</b> — 결제 내역, 예산, 고정지출, 자산·부채, 주식, 페이 잔액, 현금 잔액, 카테고리, 알림 규칙, 설정 등 앱에 기록되는 모든 데이터는 이용자 기기 내부의 앱 전용 저장소(SQLite 데이터베이스 · SharedPreferences)에만 저장됩니다.</li>
-    <li><b>서버 영구 보관 0</b> — 위 데이터는 개발자의 서버로 전송되거나 영구 보관되지 않습니다. 앱은 기기 백업(<code>allowBackup=false</code>)과 평문 통신(<code>usesCleartextTraffic=false</code>)을 허용하지 않습니다.</li>
+    <li><b>서버 영구 보관 0</b> — 위 데이터는 개발자의 서버로 자동 전송되거나 영구 보관되지 않습니다(이용자가 AI 우편함으로 보낸 항목은 아래 4항의 1회용 우편함에만 최대 72시간 임시 보관됩니다). 앱은 기기 백업(<code>allowBackup=false</code>)과 평문 통신(<code>usesCleartextTraffic=false</code>)을 허용하지 않습니다.</li>
   </ul>
 </section>
 
@@ -93,28 +93,28 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <h2><span class="n">3</span>앱 권한 안내</h2>
   <table>
     <tr><th>권한 · 접근</th><th>용도</th><th>허용 방식</th></tr>
-    <tr><td><code>INTERNET</code></td><td>아래 4항의 <b>선택 기능</b>을 이용자가 켜거나 누를 때만 사용합니다. 그 외에는 네트워크 요청을 하지 않습니다.</td><td>앱 설치 시 선언 (통신은 선택 기능에서만 발생)</td></tr>
+    <tr><td><code>INTERNET</code></td><td>아래 4항의 <b>선택 기능</b>에만 사용합니다. 요청은 앱을 열 때 우편함 새 항목 자동 확인(기본)과 이용자가 켜거나 누를 때만 생깁니다. 그 외에는 네트워크 요청을 하지 않습니다.</td><td>앱 설치 시 선언 (통신은 4항의 기능에서만 발생)</td></tr>
     <tr><td>알림 접근<br>(NotificationListenerService)</td><td>결제 알림 감지 및 기기 내 파싱</td><td>이용자가 시스템 설정에서 직접 허용 (선택)</td></tr>
   </table>
   <div class="note">이 밖의 권한은 요청하지 않습니다 — SMS·연락처·위치·카메라·마이크·전체 저장소 접근 권한이 없습니다. 선언된 권한은 <code>INTERNET</code> 1개뿐입니다.</div>
 </section>
 
 <section id="s4">
-  <h2><span class="n">4</span>선택 기능의 네트워크 통신 (기본값 꺼짐 · 이용자가 켜거나 누를 때만)</h2>
+  <h2><span class="n">4</span>선택 기능의 네트워크 통신 (이용자가 켜거나 누를 때만 요청)</h2>
   <ol>
     <li><b>실시간 주식 시세 (선택)</b> — 이용자가 공공데이터포털(금융위원회 주식시세정보) 또는 Finnhub에서 직접 발급받아 입력한 <b>공식 API 키</b>로만 시세를 조회합니다. 키는 기기에만 저장되며 JSON 백업에 포함되지 않습니다. 요청에는 종목 코드·티커와 키만 담기며, 키를 입력하지 않으면 아무 요청도 하지 않습니다.</li>
-    <li><b>1회용 AI 우편함 릴레이 (선택)</b> — 기본 주소 <code>https://autoledger-relay.bbang-ledger.workers.dev</code>(Cloudflare Workers + KV)가 앱에 내장되어 있습니다. 이용자가 <b>연결 테스트</b>를 누르거나, 이용자가 연결한 AI 에이전트가 보낸 우편함 항목을 확인할 때만 요청이 생기며, 설정에서 서버 주소를 비우면 꺼집니다.
+    <li><b>1회용 AI 우편함 릴레이 (선택)</b> — 기본 주소 <code>https://autoledger-relay.bbang-ledger.workers.dev</code>(Cloudflare Workers + KV)가 앱에 내장되어 있으며, <b>앱의 AI 데이터 동기화는 이 우편함 하나만</b> 사용합니다. 요청은 앱을 열 때 우편함에 새 항목이 있는지 자동으로 확인하거나(기본), 이용자가 <b>지금 가져오기</b>·<b>연결 테스트</b>를 누를 때만 생깁니다. 릴레이 주소는 개발자 설정에서 다른 주소로 바꿀 수 있습니다(비우면 기본 주소로 돌아갑니다).
       <ul>
         <li><b>최대 72시간 보관</b> — 받은 항목은 <code>expirationTtl = 259200</code>초(72시간)로만 보관되고 시간이 지나면 자동 삭제됩니다.</li>
-        <li><b>꺼내면 즉시 삭제</b> — 폰 앱이 항목을 꺼내 반영한 뒤 <code>DELETE /inbox/{코드}/{항목}</code>로 바로 삭제합니다(기본 ON).</li>
+        <li><b>꺼내면 즉시 삭제</b> — 폰 앱이 항목을 꺼내 반영한 뒤 <code>DELETE /inbox/{코드}/{항목}</code>로 바로 삭제합니다.</li>
         <li><b>로그·분석·추적 0</b> — 서버는 요청 본문·금액·가맹점·우편함 코드를 기록하지 않습니다(<code>console</code> 로그 없음, 쿠키·광고·통계 없음).</li>
         <li><b>금융 정보 0인 표시 한 줄</b> — 금융 데이터를 담은 항목에는 항상 TTL이 붙습니다. TTL이 없는 키는 “이 무작위 우편함 코드는 이미 쓰였다”는 표시(<code>{"v":1,"at":…}</code>) 한 줄뿐입니다.</li>
-        <li><b>익명 코드</b> — 우편함 코드는 기기에서 만든 무작위 UUID v4이며, <b>새로 발급</b>으로 언제든 바꿀 수 있습니다. 남용 방지를 위해 본문 64KB 제한·대기 200건 제한·10분에 쓰기 60회 제한이 적용됩니다.</li>
+        <li><b>익명 코드</b> — 우편함 코드는 기기에서 만든 무작위 UUID v4이며, <b>새로 발급</b>으로 언제든 바꿀 수 있습니다. 남용 방지를 위해 본문 64KB 제한·대기 200건 제한·10분에 쓰기 60회 제한·UUID 형식 검사가 적용됩니다.</li>
+        <li><b>다른 수신함 없음</b> — 예전 버전에 있던 별도의 클라우드 수신함 주소 입력과 관련 코드는 제거되었고, AI가 보낸 데이터는 위 1회용 우편함으로만 들어옵니다.</li>
       </ul>
     </li>
-    <li><b>이용자가 직접 입력한 클라우드(Firebase 등) 수신함 주소 (선택)</b> — 기본값은 비어 있습니다. 이용자가 주소를 입력한 경우에만 그 주소로 요청하며, 다른 곳으로 보내지 않습니다.</li>
-    <li><b>이용자가 직접 입력한 원격 알림 규칙 주소 (선택)</b> — 기본값은 비어 있습니다. 정적 JSON 규칙 파일만 내려받으며 개인정보를 보내지 않습니다. 이 가이드와 함께 배포되는 <code>rules.json</code>에는 개인정보가 없습니다.</li>
-    <li><b>외부 시세 페이지 열기</b> — 이용자가 누를 때만 기본 브라우저로 해당 페이지를 엽니다.</li>
+    <li><b>원격 알림 규칙 주소 (선택 · 기본값 내장)</b> — 이 사이트(GitHub Pages)에 올라온 정적 <code>rules.json</code>(읽기 전용 공개 파일, 개인정보 없음)이 기본 주소로 들어 있습니다. 이용자가 <b>규칙 새로고침</b>을 누를 때만 이 파일을 내려받으며, 개인정보를 보내지 않습니다. 주소를 바꾸거나 비울 수 있고, 비우면 기본 내장 규칙만 사용합니다.</li>
+    <li><b>외부 시세 페이지 열기</b> — 이용자가 누를 때만 기본 브라우저로 해당 종목의 시세 페이지(네이버 금융 또는 Yahoo Finance)를 엽니다.</li>
   </ol>
 </section>
 
@@ -123,7 +123,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <ul>
     <li><b>기기 내 데이터</b> — 앱의 <b>전체 비우기</b>를 실행하거나 앱을 삭제하면 기기의 모든 기록이 즉시 파기됩니다.</li>
     <li><b>백업 · CSV 내보내기</b> — 이용자가 누를 때만 파일을 만들어 이용자가 고른 앱·위치로 공유·저장합니다.</li>
-    <li><b>릴레이 서버 임시 데이터</b> — 항목은 최대 72시간 뒤 자동 삭제되고, 폰 앱이 꺼내 가는 즉시 삭제됩니다. 영구 보관은 없습니다.</li>
+    <li><b>릴레이 서버 임시 데이터</b> — 금융 항목은 최대 72시간 뒤 자동 삭제되고, 폰 앱이 꺼내 가는 즉시 삭제됩니다. 서버에 남는 것은 “이 무작위 우편함 코드는 이미 쓰였다”는 금융 정보 0의 표시 한 줄뿐이며, 금융 데이터의 영구 보관은 없습니다.</li>
   </ul>
 </section>
 
@@ -132,7 +132,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <ul>
     <li>앱은 개인정보를 수집하지 않으므로, 이용자의 개인정보를 제3자에게 판매·제공·공유하지 않습니다.</li>
     <li>이용자가 직접 입력한 API 키로 시세를 조회할 때 그 요청은 시세 제공자(공공데이터포털·Finnhub)로 곧바로 전송됩니다(개인정보가 아닌 종목 코드·티커와 키만). 1회용 우편함 릴레이는 Cloudflare Workers·KV 인프라를 사용합니다.</li>
-    <li><b>광고 · 사용 분석 · 추적 SDK 없음</b> — 이 버전(v1.3 공개판)에는 광고·사용 분석·추적 도구가 들어 있지 않습니다. 향후 광고·결제 등이 추가되면 이 방침을 개정해 먼저 알립니다.</li>
+    <li><b>광고 · 사용 분석 · 추적 SDK 없음</b> — 이 앱에는 광고·사용 분석·추적 도구가 들어 있지 않습니다. 향후 광고·결제 등이 추가되면 이 방침을 개정해 먼저 알립니다.</li>
   </ul>
 </section>
 
@@ -140,7 +140,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <h2><span class="n">7</span>이용자의 권리와 행사 방법</h2>
   <ul>
     <li>앱은 계정이 없고 서버에 저장되는 개인정보가 없으므로, 모든 데이터의 열람·수정·삭제는 기기 안에서 이용자가 직접 합니다.</li>
-    <li>설정에서 우편함 코드 <b>새로 발급</b>, 서버 주소 비우기, 시세 API 키 <b>지우기</b>, 원격 규칙 지우기, 데이터 <b>전체 비우기</b>를 언제든 실행할 수 있습니다.</li>
+    <li>설정에서 우편함 코드 <b>새로 발급</b>, 시세 API 키 <b>지우기</b>, 원격 규칙 <b>기본 규칙으로 되돌리기</b>, 데이터 <b>전체 비우기</b>를 언제든 실행할 수 있습니다. 우편함 코드를 새로 발급하면 이전 코드로 보낸 항목은 더 이상 꺼내지 않습니다.</li>
     <li>백업·내보내기로 본인 데이터를 언제든 파일(JSON·CSV)로 받을 수 있습니다.</li>
   </ul>
 </section>
@@ -155,7 +155,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <p>법령·정책 변경이나 기능 추가로 이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다. 중요한 변경은 시행일 전에 이 페이지에서 공지합니다.</p>
   <table>
     <tr><th>버전</th><th>시행일</th><th>내용</th></tr>
-    <tr><td>v1.3</td><td>2026-12-28</td><td>최초 게시 — 앱 v1.3 공개판 기준</td></tr>
+    <tr><td>v1.0</td><td>2026-12-28</td><td>최초 게시 — Snappy 공개판 기준</td></tr>
   </table>
 </section>
 
@@ -163,10 +163,10 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <h2><span class="n">EN</span>English Summary</h2>
   <p><b>Snappy (com.bbang.autoledger, developer BBANG)</b> — Privacy Policy, effective December 28, 2026.</p>
   <ul>
-    <li><b>No personal data is collected, transmitted, or stored on any server.</b> All ledger data (payments, budgets, fixed expenses, assets, debts, stocks, Pay/cash balances, settings) stays in the app's local storage on the user's device.</li>
+    <li><b>No personal data is collected or permanently stored on any server.</b> All ledger data (payments, budgets, fixed expenses, assets, debts, stocks, Pay/cash balances, settings) stays in the app's local storage on the user's device. The only server-side storage is the optional one-time AI Relay mailbox described below, which expires within 72 hours.</li>
     <li>With the user's explicit grant of <b>Notification Access (NotificationListenerService)</b>, the app reads <b>payment/card/Pay/bank notification alerts only</b> (including payment text alerts shown by messaging apps), parses them <b>on-device</b>, and never sends notification content anywhere.</li>
     <li><b>No SMS permission</b> is requested. <code>INTERNET</code> is the only declared permission.</li>
-    <li>Optional features make network requests only when the user enables or taps them: (a) stock quotes via the user's own official API key (stored locally only, excluded from backups); (b) the optional one-time <b>AI Relay mailbox</b> (<code>https://autoledger-relay.bbang-ledger.workers.dev</code>), which keeps items for at most <b>72 hours</b> (TTL 259,200 s), <b>deletes each item immediately upon pickup</b>, and performs <b>no payload logging, analytics, or tracking</b>; (c) a user-supplied cloud inbox URL; (d) a user-supplied static remote rules URL; (e) opening an external quote page on tap.</li>
+    <li>Network requests occur only for these optional features: (a) stock quotes via the user's own official API key (stored locally only, excluded from backups); (b) the one-time <b>AI Relay mailbox</b> (<code>https://autoledger-relay.bbang-ledger.workers.dev</code>) built into the app — the app checks it when it opens (default) and when the user taps Import now or Connection test; it keeps items for at most <b>72 hours</b> (TTL 259,200 s), <b>deletes each item immediately upon pickup</b>, and performs <b>no payload logging, analytics, or tracking</b>. This relay is the app's only AI-sync channel; the separate cloud inbox setting from earlier versions has been removed; (c) the built-in static remote rules file (<code>rules.json</code> on GitHub Pages, read-only, no personal data), fetched only when the user taps Refresh rules; (d) opening an external quote page on tap.</li>
     <li><b>No ads, analytics, or tracking SDKs.</b> Uninstalling the app or using "Clear all" deletes all on-device data.</li>
     <li>Contact: developer <b>BBANG</b> — see the Contact section below (Google Play store listing developer contact). The Korean version of this policy is the authoritative version.</li>
   </ul>
@@ -179,10 +179,10 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
     <li><b>앱</b>: Snappy (<code>com.bbang.autoledger</code>)</li>
     <li><b>문의</b>: Google Play 스토어의 <a href="https://play.google.com/store/apps/details?id=com.bbang.autoledger" target="_blank" rel="noopener">‘Snappy’ 앱 정보 페이지</a> → 개발자 문의처 (앱 정식 출시 후 표시)</li>
   </ul>
-  <p style="font-size:12.5px;color:var(--faint)">개인정보 보호 및 앱 이용 관련 문의를 받고 있습니다. 시행일 2026-12-28 · 최종 업데이트 2026-12-28 (v1.3)</p>
+  <p style="font-size:12.5px;color:var(--faint)">개인정보 보호 및 앱 이용 관련 문의를 받고 있습니다. 시행일 2026-12-28 · 최종 업데이트 2026-12-28 (v1.0)</p>
   <p><a class="btn ghost" href="index.html">사용 가이드로 돌아가기</a></p>
 </section>
 </main>
-<footer>Snappy v1.3 (공개판) · 패키지 com.bbang.autoledger · <a href="index.html">사용 가이드</a> · <a href="rules.json">원격 규칙 rules.json</a><br>이 페이지는 외부 스크립트·폰트·추적 없이 단일 HTML로 동작합니다.</footer>
+<footer>Snappy (공개판 · 정책 v1.0) · 패키지 com.bbang.autoledger · <a href="index.html">사용 가이드</a> · <a href="rules.json">원격 규칙 rules.json</a><br>이 페이지는 외부 스크립트·폰트·추적 없이 단일 HTML로 동작합니다.</footer>
 </body>
 </html>

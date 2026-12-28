@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-28",
-  "note": "모두의 자동 가계부 원격 알림 감지 규칙 (com.bbang.autoledger). 같은 id의 프리셋은 기본 내장 규칙을 덮어쓰고, 새 id는 추가됩니다. 개인정보 없음.",
+  "note": "Snappy 원격 알림 감지 규칙 (com.bbang.autoledger). 같은 id의 프리셋은 기본 내장 규칙을 덮어쓰고, 새 id는 추가됩니다. 개인정보 없음.",
   "presets": [
     {
       "id": "wooricard",
