@@ -1,0 +1,27 @@
+<p>2027년 1월 1일부터 건설업 공사금액 50억 원 이상 현장은 위험성평가를 하지 않거나, 결과를 근로자에게 공유하지 않거나, 기록을 보존하지 않으면 과태료가 부과됩니다.</p>
+<p>고용노동부는 12월 27일 보도자료로 이 일정을 다시 확인했습니다. 미실시는 최대 1,000만원, 결과 미공유는 최대 500만원, 기록·보존 미이행은 최대 300만원이고, 1월 1일부터 3월 31일까지는 특별지도기간도 운영합니다.</p>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="01-cover-risk-2027.jpg"><img src="https://kimbwoo21-star.github.io/promo-kmong/01-cover-risk-2027.jpg" alt="2027년 1월 시행 개정 위험성평가 엑셀 양식 8시트 구성" style="max-width:100%;height:auto;"></figure>
+<p>고용노동부고시 제2026-73호(2026.11.04 전부개정)는 상시평가 흐름을 매월 1회 이상 근로자가 참여하는 평가, 매주 관리자 논의와 이행 점검, 매 작업일마다 작업 전 안전점검회의(TBM)로 정리했습니다.</p>
+<p>막상 현장에서 서류를 만들어 보면 이 흐름이 은근히 번거롭습니다.<br>월간에 쓴 유해·위험요인을 주간 이행점검표에 또 옮겨 적고, 거기서 미이행으로 남긴 항목을 주간평가회의록에 다시 치다 보면 오타 나고 누락되기 일쑤입니다.</p>
+<p>그래서 현장에서 바로 돌려 쓰려고 <strong>엑셀 8개 시트 자동 연동 패키지</strong>를 묶어 크몽에 올렸습니다.</p>
+<h2>파일 열면 바로 보이는 구성 (총 5종 · ZIP 752KB)</h2>
+<ul><li><strong>빈 양식</strong> (xlsx + A4 인쇄용 PDF 13쪽) — 현장 투입용 원본</li><li><strong>작성 샘플</strong> (xlsx + PDF 13쪽) — 토공 16건 예시와 가상 서명이 채워진 참고본</li><li><strong>실무 가이드</strong> (PDF 15쪽) — 작성 순서와 시트 활용법 정리</li></ul>
+<p>시트는 00_사용안내, 01_실시규정, 02_월간_위험성평가, 03_주간_이행점검, 03-1_주간평가회의, 04_일일_TBM, 05_공종별_위험요인DB(10개 공종 117건), 06_예정공정표까지 8개입니다.</p>
+<h2>실무자가 쓰기 편하게 손본 것 3가지</h2>
+<p><strong>① 노란 칸만 치면 됩니다</strong><br><strong>노란 칸은 직접 입력</strong>, <strong>회색 칸은 자동 수식</strong>입니다. 작성 시트인 01_실시규정, 02_월간_위험성평가, 03_주간_이행점검, 03-1_주간평가회의, 04_일일_TBM, 06_예정공정표를 같은 색 규칙으로 맞췄고, 수식을 실수로 건드리지 않도록 02·03·03-1·04·06 시트에 암호 없는 시트 보호를 걸어 뒀습니다.</p>
+<p><strong>② 이번 주 점검할 항목만 드롭다운으로 쏙</strong><br>03_주간_이행점검에서 관리번호를 드롭다운으로 고르면 02_월간_위험성평가 내용이 INDEX/MATCH로 자동으로 불려 옵니다. 안 쓴 빈 행은 COUNTIFS 집계에서 빠져서 미점검 숫자가 뻥튀기되지 않습니다.</p>
+<p><strong>③ 주간평가회의 미이행은 최대 5건까지 자동</strong><br>03-1_주간평가회의에서 미이행(없으면 이월) 항목이 1건만 뜨던 문제를 없애고, <strong>최대 5건까지 자동 연결(6건 이상은 외 N건)</strong>되게 잡았습니다. TEXTJOIN·FILTER 같은 신형 함수를 안 써서 구버전 엑셀에서도 오류 없이 돌아갑니다.</p>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="02-flow-auto-link.jpg"><img src="https://kimbwoo21-star.github.io/promo-kmong/02-flow-auto-link.jpg" alt="월간 위험성평가에서 주간 이행점검·주간평가회의·일일 TBM까지 자동 연동 구조" style="max-width:100%;height:auto;"></figure>
+<p>월간에 적은 관리번호 하나가 주간 이행점검, 주간평가회의, 일일 TBM까지 그대로 이어집니다.</p>
+<h2>어떤 패키지를 골라야 할까</h2>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="03-compare-pack1-pack2.jpg"><img src="https://kimbwoo21-star.github.io/promo-kmong/03-compare-pack1-pack2.jpg" alt="1호 올인원 패키지와 2호 인테리어·리모델링 심화 DB 비교" style="max-width:100%;height:auto;"></figure>
+<p><strong>건설현장 전체 공종이 필요하면 — 1호 올인원 패키지 (29,000원)</strong><br>8개 시트와 공종별 위험요인 117건, 빈 양식·작성 샘플·가이드까지 한 묶음입니다.</p>
+<ul><li>크몽: <a href="https://kmong.com/gig/954489" target="_blank" rel="noopener">https://kmong.com/gig/954489</a></li><li>스마트스토어: <a href="https://smartstore.naver.com/rakkkk/products/13964353096" target="_blank" rel="noopener">https://smartstore.naver.com/rakkkk/products/13964353096</a></li></ul>
+<p><strong>인테리어·리모델링 전용 DB만 필요하면 — 2호 심화 DB 120건 (크몽 10,000원 / 스마트스토어 9,900원)</strong><br>양식 없이 00_사용안내와 05_공종별_위험요인DB 2개 시트, PDF 7쪽만 담았습니다. 실내 철거·해체부터 준공 청소·보양까지 10개 공종 12건씩 120건이고, 1호와 코드가 겹치지 않게 IP-01~12(도장·방염), IE-01~12(실내 전기·조명)처럼 공종별 접두어를 따로 붙였습니다.</p>
+<ul><li>크몽: <a href="https://kmong.com/gig/955997" target="_blank" rel="noopener">https://kmong.com/gig/955997</a></li><li>스마트스토어: <a href="https://smartstore.naver.com/rakkkk/products/13964590296" target="_blank" rel="noopener">https://smartstore.naver.com/rakkkk/products/13964590296</a></li></ul>
+<h2>자주 묻는 질문</h2>
+<p><strong>Q. 회사·현장 기존 자료가 섞여 있진 않나요?</strong><br>아닙니다. 공개 법령·고시 서식과 일반 건설안전 실무 기준으로만 새로 작성했고, 예시 현장·서명도 모두 가상입니다.</p>
+<p><strong>Q. 한셀이나 구글 시트에서도 되나요?</strong><br>Microsoft Excel 기준으로 설계했습니다. 한셀·구글 시트에서는 일부 서식이나 드롭다운·인쇄 영역이 달라질 수 있습니다.</p>
+<p><strong>Q. 1구매로 여러 현장에 써도 되나요?</strong><br>1구매자·1현장 기준이며 무단 복제·재배포·재판매는 제한됩니다.</p>
+<p>※ 현장별 공사시방과 최신 법령을 확인한 뒤 현장 조건에 맞게 수정해 사용하세요.</p>
+<p>2027년 1월 시행 전에 미리 세팅해 두고 싶으시면 위 링크에서 구성부터 살펴보셔도 좋습니다.</p>
