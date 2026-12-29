@@ -75,6 +75,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
     <li><b>수집 없음</b> — 앱은 회원가입·로그인 절차가 없으며, 이름·전화번호·이메일·주소·계좌번호·카드번호 등 이용자를 식별할 수 있는 개인정보를 수집하지 않습니다.</li>
     <li><b>기기 내 저장</b> — 결제 내역, 예산, 고정지출, 자산·부채, 주식, 페이 잔액, 현금 잔액, 카테고리, 알림 규칙, 설정 등 앱에 기록되는 모든 데이터는 이용자 기기 내부의 앱 전용 저장소(SQLite 데이터베이스 · SharedPreferences)에만 저장됩니다.</li>
     <li><b>서버 영구 보관 0</b> — 위 데이터는 개발자의 서버로 자동 전송되거나 영구 보관되지 않습니다(이용자가 AI 우편함으로 보낸 항목은 아래 4항의 1회용 우편함에만 최대 72시간 임시 보관됩니다). 앱은 기기 백업(<code>allowBackup=false</code>)과 평문 통신(<code>usesCleartextTraffic=false</code>)을 허용하지 않습니다.</li>
+    <li><b>앱 잠금(PIN·지문, 선택)</b> — 4자리 PIN 은 기기에 salt + SHA-256 해시로만 저장하고 평문은 저장하지 않습니다. 지문·생체 인식 잠금 해제는 Android 시스템 <code>BiometricPrompt</code> 가 기기 안에서 확인하며, 앱은 지문 정보를 읽거나 저장하지 않습니다.</li>
   </ul>
 </section>
 
@@ -94,9 +95,10 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <table>
     <tr><th>권한 · 접근</th><th>용도</th><th>허용 방식</th></tr>
     <tr><td><code>INTERNET</code></td><td>아래 4항의 <b>선택 기능</b>에만 사용합니다. 요청은 앱을 열 때 우편함 새 항목 자동 확인(기본)과 이용자가 켜거나 누를 때만 생깁니다. 그 외에는 네트워크 요청을 하지 않습니다.</td><td>앱 설치 시 선언 (통신은 4항의 기능에서만 발생)</td></tr>
+    <tr><td><code>USE_BIOMETRIC</code><br><code>USE_FINGERPRINT</code><br>(Android 9 이하)</td><td>앱 잠금 화면의 <b>지문·생체 인식 잠금 해제</b>(선택 기능)에만 사용합니다. 지문 확인은 Android 시스템 <code>BiometricPrompt</code> 가 기기 안에서 처리하며, 앱은 지문 정보를 읽거나 저장하지 않습니다.</td><td>앱 설치 시 선언 · 설정에서 앱 잠금의 지문 해제를 켤 때만 사용 (선택)</td></tr>
     <tr><td>알림 접근<br>(NotificationListenerService)</td><td>결제 알림 감지 및 기기 내 파싱</td><td>이용자가 시스템 설정에서 직접 허용 (선택)</td></tr>
   </table>
-  <div class="note">이 밖의 권한은 요청하지 않습니다 — SMS·연락처·위치·카메라·마이크·전체 저장소 접근 권한이 없습니다. 선언된 권한은 <code>INTERNET</code> 1개뿐입니다.</div>
+  <div class="note">이 밖의 권한은 요청하지 않습니다 — SMS·연락처·위치·카메라·마이크·전체 저장소 접근 권한이 없습니다. 선언된 권한은 <code>INTERNET</code> · <code>USE_BIOMETRIC</code> · <code>USE_FINGERPRINT</code>(Android 9 이하) 3개뿐입니다.</div>
 </section>
 
 <section id="s4">
@@ -155,6 +157,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <p>법령·정책 변경이나 기능 추가로 이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다. 중요한 변경은 시행일 전에 이 페이지에서 공지합니다.</p>
   <table>
     <tr><th>버전</th><th>시행일</th><th>내용</th></tr>
+    <tr><td>v1.0.0</td><td>2026-12-29</td><td>권한 표에 앱 잠금 지문(<code>USE_BIOMETRIC</code>·<code>USE_FINGERPRINT</code>) 추가 · 문의처 이메일 게시</td></tr>
     <tr><td>v1.0</td><td>2026-12-28</td><td>최초 게시 — Snappy 공개판 기준</td></tr>
   </table>
 </section>
@@ -165,7 +168,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <ul>
     <li><b>No personal data is collected or permanently stored on any server.</b> All ledger data (payments, budgets, fixed expenses, assets, debts, stocks, Pay/cash balances, settings) stays in the app's local storage on the user's device. The only server-side storage is the optional one-time AI Relay mailbox described below, which expires within 72 hours.</li>
     <li>With the user's explicit grant of <b>Notification Access (NotificationListenerService)</b>, the app reads <b>payment/card/Pay/bank notification alerts only</b> (including payment text alerts shown by messaging apps), parses them <b>on-device</b>, and never sends notification content anywhere.</li>
-    <li><b>No SMS permission</b> is requested. <code>INTERNET</code> is the only declared permission.</li>
+    <li><b>No SMS permission</b> is requested. The only declared permissions are <code>INTERNET</code>, <code>USE_BIOMETRIC</code>, and <code>USE_FINGERPRINT</code> (Android 9 and below); the last two are used solely for the optional fingerprint app-lock unlock via the system <code>BiometricPrompt</code> — the app never reads or stores biometric data.</li>
     <li>Network requests occur only for these optional features: (a) stock quotes via the user's own official API key (stored locally only, excluded from backups); (b) the one-time <b>AI Relay mailbox</b> (<code>https://autoledger-relay.bbang-ledger.workers.dev</code>) built into the app — the app checks it when it opens (default) and when the user taps Import now or Connection test; it keeps items for at most <b>72 hours</b> (TTL 259,200 s), <b>deletes each item immediately upon pickup</b>, and performs <b>no payload logging, analytics, or tracking</b>. This relay is the app's only AI-sync channel; the separate cloud inbox setting from earlier versions has been removed; (c) the built-in static remote rules file (<code>rules.json</code> on GitHub Pages, read-only, no personal data), fetched only when the user taps Refresh rules; (d) opening an external quote page on tap.</li>
     <li><b>No ads, analytics, or tracking SDKs.</b> Uninstalling the app or using "Clear all" deletes all on-device data.</li>
     <li>Contact: developer <b>BBANG</b> — see the Contact section below (Google Play store listing developer contact). The Korean version of this policy is the authoritative version.</li>
@@ -177,9 +180,10 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
   <ul>
     <li><b>개발자</b>: BBANG</li>
     <li><b>앱</b>: Snappy (<code>com.bbang.autoledger</code>)</li>
-    <li><b>문의</b>: Google Play 스토어의 <a href="https://play.google.com/store/apps/details?id=com.bbang.autoledger" target="_blank" rel="noopener">‘Snappy’ 앱 정보 페이지</a> → 개발자 문의처 (앱 정식 출시 후 표시)</li>
+    <li><b>문의</b>: <a href="mailto:kimbwoo21@gmail.com">kimbwoo21@gmail.com</a></li>
+    <li><b>Google Play</b>: <a href="https://play.google.com/store/apps/details?id=com.bbang.autoledger" target="_blank" rel="noopener">‘Snappy’ 앱 정보 페이지</a></li>
   </ul>
-  <p style="font-size:12.5px;color:var(--faint)">개인정보 보호 및 앱 이용 관련 문의를 받고 있습니다. 시행일 2026-12-28 · 최종 업데이트 2026-12-28 (v1.0)</p>
+  <p style="font-size:12.5px;color:var(--faint)">개인정보 보호 및 앱 이용 관련 문의를 받고 있습니다. 시행일 2026-12-28 · 최종 업데이트 2026-12-29 (v1.0.0)</p>
   <p><a class="btn ghost" href="index.html">사용 가이드로 돌아가기</a></p>
 </section>
 </main>
