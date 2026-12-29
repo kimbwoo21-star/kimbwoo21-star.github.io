@@ -1,0 +1,35 @@
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="cover-16x9.jpg"><img src="https://kimbwoo21-star.github.io/promo-1700/cover-16x9.jpg" alt="공사 현장의 콘크리트 기둥과 가설 펜스" style="max-width:100%;height:auto;"></figure>
+<p>월요일부터 금요일까지 하루도 안 빠지고 나갔는데, 일급 다섯 번 받고 주휴수당은 한 푼도 안 들어온 경우가 있어요.</p>
+<p>현장 일용직이면 한 번쯤 겪는 일인데, 계산이 틀린 게 아니라 다음 주 일정이 없어서일 수 있어요.</p>
+<p>주휴수당은 내가 일한 날의 돈이 아니라, 쉬는 날에도 받는 유급휴일 임금이거든요. 이번 주 개근만큼이나 다음 주에 그 현장에 계속 나가는지가 중요해요.</p>
+<h2>5일 개근보다 '다음 주 근로'가 먼저예요</h2>
+<p>근로기준법 제55조는 사용자가 근로자에게 1주에 평균 1회 이상의 유급휴일을 주도록 정하고 있어요.</p>
+<p>시행령 제30조는 그 유급휴일을 1주 동안의 소정근로일을 개근한 사람에게 주라고 해요.</p>
+<p>여기에 일용직만의 조건이 하나 붙어요. 고용노동부 해석(임금근로시간과-1743, 2021.8.5)은 하루 단위로 계약하고 그날 일이 끝나면 관계가 끝나는 일용근로자는 원칙적으로 유급휴일 문제가 생기지 않는다고 봐요.</p>
+<p>대신 같은 현장에서 하루 계약을 반복·갱신해 근로관계가 끊기지 않고 이어졌다면 상용근로자처럼 봐서 주휴일을 줘야 한다고 해요.</p>
+<p>그래서 이번 주 월~금을 다 나갔어도, 다음 주에 그 현장에 나갈 일이 잡혀 있지 않으면 주휴수당을 받기 어려워요.</p>
+<p>짧게 일하는 경우는 한 번 더 걸러요. 4주를 평균해 1주 소정근로시간이 15시간 미만이면 제55조 적용에서 빠져요(제18조③). 4주가 안 되면 그 기간만 평균을 내요.</p>
+<p>하루 8시간씩 일주일에 하루만 나오는 경우라면 15시간이 안 돼서 대상이 아니에요.</p>
+<h2>내 주휴수당은 얼마 — 주 5일이면 8시간분</h2>
+<p>계산식은 (1주 소정근로시간 ÷ 40) × 8시간 × 시급이에요. 40시간을 채우면 8시간분, 즉 일급 하루가 더 붙어요.</p>
+<p>2026년 최저시급 10,320원이면 주 5일(40시간) 기준 82,560원이에요. 2027년 1월 1일부터는 시급이 10,700원으로 올라서 같은 기준 85,600원이 돼요.</p>
+<table data-ke-size="size16" style="border-collapse:collapse;width:100%;"><tr><th style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">하루 8시간 기준</th><th style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">1주 소정근로시간</th><th style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주휴시간</th><th style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">2026년(10,320원)</th><th style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">2027년(10,700원)</th></tr><tr><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주 5일</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">40시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">8시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">82,560원</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">85,600원</td></tr><tr><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주 4일</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">32시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">6.4시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">66,048원</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">68,480원</td></tr><tr><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주 3일</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">24시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">4.8시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">49,536원</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">51,360원</td></tr><tr><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주 2일</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">16시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">3.2시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">33,024원</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">34,240원</td></tr><tr><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">주 1일</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">8시간</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">—</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">대상 아님</td><td style="border:1px solid #cbd5e1;padding:8px 10px;text-align:center;">대상 아님</td></tr></table>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="table-infographic.jpg"><img src="https://kimbwoo21-star.github.io/promo-1700/table-infographic.jpg" alt="일용직 주휴수당 계산표 — 주 5일 82,560원, 주 4일 66,048원, 주 3일 49,536원, 주 2일 33,024원 (2026년 최저시급 기준)" style="max-width:100%;height:auto;"></figure>
+<p>주 2일이면 16시간이라 15시간은 넘지만, 4주를 묶어 평균을 냈을 때 1주가 15시간 밑으로 내려가면 그 기간은 대상에서 빠질 수 있어요.</p>
+<p>하루 8시간을 꼭 채우지 않아도 식은 같아요. 하루 6시간씩 주 4일이면 24시간이라 주휴시간은 4.8시간이에요.</p>
+<p>1주를 꼭 월요일부터 일요일까지로 잘라야 하는 건 아니에요. 해석은 일을 시작한 뒤 어느 시점에서든 지난 1주일을 돌아보며 요건을 따지면 된다고 봐요.</p>
+<p>다만 회사가 주 시작일을 정해 급여를 계산하는 경우가 많으니, 내 출역 내역과 급여명세서의 주 단위를 먼저 맞춰 보세요.</p>
+<h2>주휴수당과 휴일수당, 이름만 닮았어요</h2>
+<p>현장에서 자주 섞이는 게 휴일수당이에요. 주휴수당은 쉬는 날에도 주는 유급휴일 임금이고, 휴일수당은 공휴일이나 일요일에 실제로 일했을 때 원래 임금에 더 얹어 주는 가산수당이에요.</p>
+<p>근로기준법 제56조는 휴일근로가 8시간 이내면 통상임금의 50% 이상, 8시간을 넘으면 100% 이상을 더 주도록 해요.</p>
+<p>크리스마스에 나갔을 때 월급제와 시급제 계산이 어떻게 갈리는지는 아래 글에 정리해 뒀어요.</p>
+<h2>못 받았으면 3년 안에 확인 — 증빙은 출역 내역부터</h2>
+<p>주휴수당도 임금이라 못 받으면 임금체불이에요. 임금채권은 3년 동안 행사하지 않으면 사라져요(제49조).</p>
+<p>다음 급여일 명세서에 주휴수당 칸이 있는지부터 보세요. 한참 지난 뒤에는 자료를 구하기 어려워요.</p>
+<p>회사에 물어볼 때는 출역 내역, 근로계약서나 일용직 계약 내역, 급여 이체 내역, 급여명세서를 챙기면 좋아요.</p>
+<p>말이 안 통하면 고용노동부 1350 상담실에 상황을 물어보고, 관할 고용노동청에 진정을 넣을 수 있어요.</p>
+<p>일용직도 4대보험은 월 8일을 기준으로 갈리고, 연말정산 때는 지급명세서가 근거가 돼요. 아래 글에서 같이 확인해 보세요.</p>
+<p>함께 보면 좋은 글</p>
+<p>· <a href="https://bbang-1.tistory.com/176" target="_blank" rel="noopener">크리스마스에 출근하면 수당 몇 배일까 — 월급제는 1.5배 추가, 시급제는 2.5배가 되는 이유</a></p>
+<p>· <a href="https://bbang-1.tistory.com/149" target="_blank" rel="noopener">일용직 4대보험 요율 2026 — 월 8일 못 채운 달, 공제 0원이 손해인 이유</a></p>
+<p>· <a href="https://bbang-1.tistory.com/172" target="_blank" rel="noopener">수습 3개월 월급 90%만 줘도 될까 — 6개월 계약과 보통인부는 100%입니다</a></p>
