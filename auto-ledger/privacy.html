@@ -41,152 +41,200 @@ footer{text-align:center;color:var(--faint);font-size:12px;padding:10px 20px 40p
 </head>
 <body>
 <header class="hero">
-  <div class="hero-in">
-    <span class="brand">Snappy.</span>
-    <h1>개인정보처리방침</h1>
-    <p>수집하는 개인정보가 없습니다. 결제 기록은 이 폰 안에만 저장됩니다.</p>
-    <div class="meta">시행일 2026-12-28 · 앱 이름 Snappy · 패키지 com.bbang.autoledger · 개발자 BBANG</div>
-  </div>
+<div class="hero-in">
+<span class="brand">Snappy.</span>
+<h1>개인정보처리방침</h1>
+<p>가계부는 기기에 저장하고, 선택한 AI 우편함만 서버를 이용합니다.</p>
+<div class="meta">시행일 2026-12-30 · Snappy 1.0.0 · 개발자 BBANG</div>
+</div>
 </header>
-
 <main>
 <nav class="toc" aria-label="목차">
-  <a href="#s1">1. 수집 정보</a>
-  <a href="#s2">2. 알림 접근</a>
-  <a href="#s3">3. 권한</a>
-  <a href="#s4">4. 선택 기능 통신</a>
-  <a href="#s5">5. 보관·파기</a>
-  <a href="#s6">6. 제3자 제공</a>
-  <a href="#s7">7. 이용자 권리</a>
-  <a href="#s8">8. 아동</a>
-  <a href="#s9">9. 방침 변경</a>
-  <a href="#en">English Summary</a>
-  <a href="#contact">문의처</a>
+<a href="#s1">처리 정보</a>
+<a href="#s2">기기 권한</a>
+<a href="#s3">네트워크</a>
+<a href="#s4">우편함</a>
+<a href="#s5">국외 이전</a>
+<a href="#s6">파기</a>
+<a href="#s7">이용자 권리</a>
+<a href="#s8">안전조치</a>
+<a href="#en">English</a>
+<a href="#contact">문의처</a>
 </nav>
-
 <section id="top">
-  <p>「Snappy」(이하 “앱”)는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 및 Google Play 정책을 준수합니다. 앱은 회원가입·로그인이 없고, 개발자의 서버에 개인정보나 금융 정보를 수집하거나 영구 보관하지 않습니다. 이 방침은 앱이 어떤 정보를 어떤 방식으로 처리하는지 안내합니다.</p>
-  <div class="ok">Snappy는 수집하는 개인정보가 없습니다. 100% 기기 내 저장.</div>
-</section>
 
+<p>이 방침은 Google Play의 Snappy 비공개 테스트 및 정식 배포판(버전 1.0.0, 패키지 com.bbang.autoledger)에 적용됩니다. 운영자는 BBANG이며 개인정보 보호법에 따라 처리 내용을 알려드립니다.</p>
+<div class="ok">AI 우편함은 선택입니다. 동의하지 않아도 결제 알림 자동 기록, 회기·카드·자산 관리, AI 결과 복사·붙여넣기를 이용할 수 있습니다.</div>
+</section>
 <section id="s1">
-  <h2><span class="n">1</span>수집하는 개인정보 및 처리 목적</h2>
-  <ul>
-    <li><b>수집 없음</b> — 앱은 회원가입·로그인 절차가 없으며, 이름·전화번호·이메일·주소·계좌번호·카드번호 등 이용자를 식별할 수 있는 개인정보를 수집하지 않습니다.</li>
-    <li><b>기기 내 저장</b> — 결제 내역, 예산, 고정지출, 자산·부채, 주식, 페이 잔액, 현금 잔액, 카테고리, 알림 규칙, 설정 등 앱에 기록되는 모든 데이터는 이용자 기기 내부의 앱 전용 저장소(SQLite 데이터베이스 · SharedPreferences)에만 저장됩니다.</li>
-    <li><b>서버 영구 보관 0</b> — 위 데이터는 개발자의 서버로 자동 전송되거나 영구 보관되지 않습니다(이용자가 AI 우편함으로 보낸 항목은 아래 4항의 1회용 우편함에만 최대 72시간 임시 보관됩니다). 앱은 기기 백업(<code>allowBackup=false</code>)과 평문 통신(<code>usesCleartextTraffic=false</code>)을 허용하지 않습니다.</li>
-    <li><b>앱 잠금(PIN·지문, 선택)</b> — 4자리 PIN 은 기기에 salt + SHA-256 해시로만 저장하고 평문은 저장하지 않습니다. 지문·생체 인식 잠금 해제는 Android 시스템 <code>BiometricPrompt</code> 가 기기 안에서 확인하며, 앱은 지문 정보를 읽거나 저장하지 않습니다.</li>
-  </ul>
+<h2>
+<span class="n">1</span>처리하는 개인정보 및 목적</h2>
+<table>
+<tr>
+<th>구분</th>
+<th>항목·이용 목적</th>
+<th>처리 위치</th>
+</tr>
+<tr>
+<td>기본 가계부</td>
+<td>결제·예산·고정지출·자산·부채·주식·카드·계좌 이름·메모·알림 규칙·설정. 기록 및 결산 계산.</td>
+<td>이용자 기기</td>
+</tr>
+<tr>
+<td>선택 AI 우편함</td>
+<td>송신 전용 무작위 식별 코드, 앱 공개키, 수신 항목 식별값·제출/만료시간·남용 방지 횟수, 이용자가 AI에 요청해 보낸 구매·금융 내역·사용자 입력 JSON. 전송·임시 보관·수신·삭제 처리 및 남용 방지.</td>
+<td>Cloudflare 및 기기(§4·5)</td>
+</tr>
+<tr>
+<td>선택 시세 조회</td>
+<td>이용자 발급 API 키·종목 코드. 시세 받아오기.</td>
+<td>이용자 기기 및 해당 제공처</td>
+</tr>
+<tr>
+<td>문의</td>
+<td>이메일 주소 및 이용자가 제공한 문의 내용. 요청 확인·답변·권리 행사.</td>
+<td>담당자의 문의 메일</td>
+</tr>
+</table>
+<p>회원가입과 앱 로그인은 없으며 이름·전화번호·이메일·전체 계좌번호·카드번호를 앱에서 필수로 요구하지 않습니다. 자유 메모나 AI가 보낸 정보에는 이용자가 직접 개인정보를 포함할 수 있습니다. 불필요한 개인정보, 카드 전체 번호, 비밀번호, 인증번호, 주민등록번호는 입력하거나 보내지 마십시오.</p>
 </section>
-
 <section id="s2">
-  <h2><span class="n">2</span>알림 접근(NotificationListenerService)을 사용하는 방식</h2>
-  <p>앱의 핵심 기능은 카드사·은행·간편결제 앱의 <b>결제 알림</b>(및 문자 앱으로 오는 결제 문자 알림)을 감지해 가계부에 기록하는 것입니다. 이를 위해 Android의 <code>NotificationListenerService</code>(알림 접근)를 사용합니다.</p>
-  <ul>
-    <li><b>결제 알림만 감지</b> — 앱은 결제·카드·페이·은행 알림만 감지 대상으로 삼습니다. 기본 제공 프리셋(카드사·은행 계좌·간편결제·문자 23종)과 무시 키워드(광고·이벤트·포인트 적립 안내·리뷰 작성 등)로 결제와 무관한 알림은 걸러냅니다.</li>
-    <li><b>기기 내 파싱</b> — 알림의 판별과 금액·가맹점 추출은 전적으로 기기 안에서만 이루어지며, 알림 원문이나 파싱 결과를 외부로 전송하지 않습니다.</li>
-    <li><b>이용자가 직접 허용</b> — 알림 접근은 Android 시스템 설정의 특별 접근 권한으로, 이용자가 직접 허용한 경우에만 동작합니다. 허용하지 않아도 수동 입력·가져오기 등 나머지 기능은 정상 동작합니다.</li>
-    <li><b>SMS 권한 없음</b> — 앱은 SMS 권한(<code>RECEIVE_SMS</code>, <code>READ_SMS</code> 등)을 요청하지 않습니다. 문자로 오는 결제 알림도 SMS 권한이 아니라 알림 접근으로 읽습니다.</li>
-  </ul>
+<h2>
+<span class="n">2</span>결제 알림 및 기기 권한</h2>
+<ul>
+<li>
+<b>알림 접근(선택)</b>: Android 알림 접근을 이용자가 허용하면 카드사·은행·간편결제·문자 앱이 표시하는 알림 텍스트를 기기에서 분석하여 지출을 기록합니다. 알림 서비스는 알림을 전달받지만 앱은 결제와 관련된 유형만 처리하고, 등록된 규칙에 따라 무관한 알림을 제외합니다. 문자함·연락처·통화기록을 직접 읽지 않으며 알림 원문 및 자동 기록은 개발자 서버로 전송하지 않습니다.</li>
+<li>
+<b>인터넷 권한</b>: 아래 공개 자료 조회, 선택 우편함 및 시세 조회에 사용합니다. 평문 HTTP는 허용하지 않습니다.</li>
+<li>
+<b>생체 인식 권한(선택)</b>: 앱 잠금 해제는 Android의 생체 인식 기능을 사용하며 지문·생체 정보를 앱에서 읽거나 보관하지 않습니다. PIN은 평문 대신 해시로 보관합니다.</li>
+</ul>
+<p>위치·연락처·SMS함·통화기록·카메라·마이크·전체 파일 접근 권한을 요청하지 않습니다. 알림 접근 동의를 끄면 자동 기록만 중단되고 다른 기능은 계속 사용할 수 있습니다.</p>
 </section>
-
 <section id="s3">
-  <h2><span class="n">3</span>앱 권한 안내</h2>
-  <table>
-    <tr><th>권한 · 접근</th><th>용도</th><th>허용 방식</th></tr>
-    <tr><td><code>INTERNET</code></td><td>아래 4항의 <b>선택 기능</b>에만 사용합니다. 요청은 앱을 열 때 우편함 새 항목 자동 확인(기본)과 이용자가 켜거나 누를 때만 생깁니다. 그 외에는 네트워크 요청을 하지 않습니다.</td><td>앱 설치 시 선언 (통신은 4항의 기능에서만 발생)</td></tr>
-    <tr><td><code>USE_BIOMETRIC</code><br><code>USE_FINGERPRINT</code><br>(Android 9 이하)</td><td>앱 잠금 화면의 <b>지문·생체 인식 잠금 해제</b>(선택 기능)에만 사용합니다. 지문 확인은 Android 시스템 <code>BiometricPrompt</code> 가 기기 안에서 처리하며, 앱은 지문 정보를 읽거나 저장하지 않습니다.</td><td>앱 설치 시 선언 · 설정에서 앱 잠금의 지문 해제를 켤 때만 사용 (선택)</td></tr>
-    <tr><td>알림 접근<br>(NotificationListenerService)</td><td>결제 알림 감지 및 기기 내 파싱</td><td>이용자가 시스템 설정에서 직접 허용 (선택)</td></tr>
-  </table>
-  <div class="note">이 밖의 권한은 요청하지 않습니다 — SMS·연락처·위치·카메라·마이크·전체 저장소 접근 권한이 없습니다. 선언된 권한은 <code>INTERNET</code> · <code>USE_BIOMETRIC</code> · <code>USE_FINGERPRINT</code>(Android 9 이하) 3개뿐입니다.</div>
+<h2>
+<span class="n">3</span>인터넷 연결 및 외부 기능</h2>
+<ul>
+<li>
+<b>공개 설정·공지·규칙</b>: 앱의 실행·설정 등에서 GitHub Pages에 게시된 공개 설정 및 공지 파일을 가져오며, 선택적 규칙 새로고침은 공개 규칙 파일을 내려받습니다. 가계부 정보는 해당 요청에 포함하지 않습니다. 통신에 필요한 IP 주소 등의 접속 정보는 호스팅 제공자의 처리 범위에 속합니다. <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">GitHub 개인정보 안내</a>.</li>
+<li>
+<b>시세 조회(선택)</b>: 공공데이터포털 또는 Finnhub에서 직접 발급받은 키를 이용자가 입력한 경우, 기기에서 제공처에 HTTPS로 해당 키와 종목 코드·티커 등의 조회 요청을 직접 보냅니다. 키는 앱에 저장하고 백업에 넣지 않으며, 개발자 우편함 서버를 경유하지 않습니다. 키는 제공자의 인증 식별자일 수 있습니다. <a href="https://www.data.go.kr">공공데이터포털</a> · <a href="https://finnhub.io">Finnhub</a>.</li>
+<li>
+<b>외부 AI(선택)</b>: 앱 자체에 내장된 AI나 외부 AI 계정 로그인이 없습니다. 사용자가 직접 선택한 AI에 자료를 제공하며 그 서비스의 약관 및 방침이 적용됩니다. AI가 HTTP 기능을 지원하지 않을 때는 JSON 결과를 복사해 붙여넣을 수 있습니다. 개발자는 외부 AI의 대화·저장·학습 설정을 통제하지 않습니다.</li>
+<li>이용자가 요청하면 외부 웹페이지를 기본 브라우저로 엽니다. 현재 배포판에는 광고·사용자 추적·분석용 SDK가 들어 있지 않습니다.</li>
+</ul>
 </section>
-
 <section id="s4">
-  <h2><span class="n">4</span>선택 기능의 네트워크 통신 (이용자가 켜거나 누를 때만 요청)</h2>
-  <ol>
-    <li><b>실시간 주식 시세 (선택)</b> — 이용자가 공공데이터포털(금융위원회 주식시세정보) 또는 Finnhub에서 직접 발급받아 입력한 <b>공식 API 키</b>로만 시세를 조회합니다. 키는 기기에만 저장되며 JSON 백업에 포함되지 않습니다. 요청에는 종목 코드·티커와 키만 담기며, 키를 입력하지 않으면 아무 요청도 하지 않습니다.</li>
-    <li><b>1회용 AI 우편함 릴레이 (선택)</b> — 기본 주소 <code>https://autoledger-relay.bbang-ledger.workers.dev</code>(Cloudflare Workers + KV)가 앱에 내장되어 있으며, <b>앱의 AI 데이터 동기화는 이 우편함 하나만</b> 사용합니다. 요청은 앱을 열 때 우편함에 새 항목이 있는지 자동으로 확인하거나(기본), 이용자가 <b>지금 가져오기</b>·<b>연결 테스트</b>를 누를 때만 생깁니다. 릴레이 주소는 개발자 설정에서 다른 주소로 바꿀 수 있습니다(비우면 기본 주소로 돌아갑니다).
-      <ul>
-        <li><b>최대 72시간 보관</b> — 받은 항목은 <code>expirationTtl = 259200</code>초(72시간)로만 보관되고 시간이 지나면 자동 삭제됩니다.</li>
-        <li><b>꺼내면 즉시 삭제</b> — 폰 앱이 항목을 꺼내 반영한 뒤 <code>DELETE /inbox/{코드}/{항목}</code>로 바로 삭제합니다.</li>
-        <li><b>로그·분석·추적 0</b> — 서버는 요청 본문·금액·가맹점·우편함 코드를 기록하지 않습니다(<code>console</code> 로그 없음, 쿠키·광고·통계 없음).</li>
-        <li><b>금융 정보 0인 표시 한 줄</b> — 금융 데이터를 담은 항목에는 항상 TTL이 붙습니다. TTL이 없는 키는 “이 무작위 우편함 코드는 이미 쓰였다”는 표시(<code>{"v":1,"at":…}</code>) 한 줄뿐입니다.</li>
-        <li><b>익명 코드</b> — 우편함 코드는 기기에서 만든 무작위 UUID v4이며, <b>새로 발급</b>으로 언제든 바꿀 수 있습니다. 남용 방지를 위해 본문 64KB 제한·대기 200건 제한·10분에 쓰기 60회 제한·UUID 형식 검사가 적용됩니다.</li>
-        <li><b>다른 수신함 없음</b> — 예전 버전에 있던 별도의 클라우드 수신함 주소 입력과 관련 코드는 제거되었고, AI가 보낸 데이터는 위 1회용 우편함으로만 들어옵니다.</li>
-      </ul>
-    </li>
-    <li><b>원격 알림 규칙 주소 (선택 · 기본값 내장)</b> — 이 사이트(GitHub Pages)에 올라온 정적 <code>rules.json</code>(읽기 전용 공개 파일, 개인정보 없음)이 기본 주소로 들어 있습니다. 이용자가 <b>규칙 새로고침</b>을 누를 때만 이 파일을 내려받으며, 개인정보를 보내지 않습니다. 주소를 바꾸거나 비울 수 있고, 비우면 기본 내장 규칙만 사용합니다.</li>
-    <li><b>외부 시세 페이지 열기</b> — 이용자가 누를 때만 기본 브라우저로 해당 종목의 시세 페이지(네이버 금융 또는 Yahoo Finance)를 엽니다.</li>
-  </ol>
+<h2>
+<span class="n">4</span>선택적 AI 우편함의 동작</h2>
+<p>개인정보 처리와 국외 이전에 각각 별도로 동의해야 연결됩니다. 신규 설치 시 자동 확인은 꺼져 있습니다. ‘내 AI에게 연결 안내 복사’를 실행하면 송신 전용 주소가 등록되어 AI에 공유할 수 있고, 사용자가 안내에서 선택하면 앱에서 자동으로 확인합니다. 자동 확인을 끄면 앱의 자동 조회만 중단되며 연결 자체는 유지됩니다.</p>
+<ul>
+<li>외부 AI에 제공되는 주소는 자료를 보내는 용도로만 사용됩니다. 읽기 및 삭제 권한은 앱 전용 인증으로 제한됩니다. 송신 주소도 개인용으로 관리하고 공용 채팅에 공유하지 마십시오.</li>
+<li>AI가 보낸 금융 JSON은 HTTPS를 통해 서버에 전달되며 서버가 일시적으로 처리한 후 앱 공개키로 암호화하여 보관합니다. 기기에서만 보유하는 개인 복호화키로 앱이 수신 자료를 해독합니다. 데이터가 AI에서 서버로 들어오는 시점에는 서버가 내용을 처리하므로 종단 간 암호화라고 단정하지 않습니다.</li>
+<li>자동 반영 또는 이용자 직접 확인으로 처리한 항목은 앱이 서버 삭제를 요청합니다. 수동 미리보기·검증 오류·고정지출 후보는 미반영 상태로 만료까지 남을 수 있습니다.</li>
+<li>설정의 ‘동의 철회·대기 자료 삭제’로 앱의 연동을 즉시 끄고 기존 주소 폐기·미반영 항목 삭제를 요청합니다. 서버 응답 실패 시 앱은 사용을 중지하고 폐기 재시도 안내를 표시합니다. 새 주소 발급은 이전 주소와 대기 항목을 폐기한 뒤 진행합니다. 기존 주소를 외부 AI에서 제거해 주세요.</li>
+</ul>
 </section>
-
 <section id="s5">
-  <h2><span class="n">5</span>보관 기간 및 파기</h2>
-  <ul>
-    <li><b>기기 내 데이터</b> — 앱의 <b>전체 비우기</b>를 실행하거나 앱을 삭제하면 기기의 모든 기록이 즉시 파기됩니다.</li>
-    <li><b>백업 · CSV 내보내기</b> — 이용자가 누를 때만 파일을 만들어 이용자가 고른 앱·위치로 공유·저장합니다.</li>
-    <li><b>릴레이 서버 임시 데이터</b> — 금융 항목은 최대 72시간 뒤 자동 삭제되고, 폰 앱이 꺼내 가는 즉시 삭제됩니다. 서버에 남는 것은 “이 무작위 우편함 코드는 이미 쓰였다”는 금융 정보 0의 표시 한 줄뿐이며, 금융 데이터의 영구 보관은 없습니다.</li>
-  </ul>
+<h2>
+<span class="n">5</span>개인정보 처리위탁 및 국외 이전</h2>
+<p>
+<b>이전 근거:</b> 개인정보 보호법 제28조의8 제1항 제1호에 따른 정보주체의 별도 동의. 선택 우편함에만 적용됩니다. 해외 이전에 동의하지 않아도 나머지 기본 기능은 이용할 수 있습니다.</p>
+<table>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+<tr>
+<td>이전받는 자·연락처</td>
+<td>Cloudflare, Inc. (101 Townsend Street, San Francisco, CA 94107, USA) · <a href="mailto:legal@cloudflare.com">legal@cloudflare.com</a> · <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">데이터 처리계약(DPA)</a>
+</td>
+</tr>
+<tr>
+<td>이전 항목</td>
+<td>§1의 우편함 식별·공개키·구매 및 금융 JSON·시각·남용 방지 정보와 접속 메타데이터. 앱 전용 비밀키는 서버 저장 대상이 아닙니다. 앱의 조회 인증값은 통신에만 이용하고 서버에 저장하지 않습니다.</td>
+</tr>
+<tr>
+<td>국가·방법·시기</td>
+<td>미국(보관 및 Durable Objects 처리 관할 설정). 외부 AI의 송신, 앱 등록·조회·삭제 때 HTTPS로 전송됩니다. Workers 표준 주소의 수신·전달 경로는 Cloudflare 글로벌 네트워크를 사용하며, 네트워크·지원 메타데이터 처리에는 미국·유럽 및 해당 운영 국가가 포함될 수 있습니다. 아래 지역 목록은 가능한 통신 처리 경로로 실제 전송에 참여하는 국가는 요청 위치·경로별로 다릅니다.</td>
+</tr>
+<tr>
+<td>목적·보유기간</td>
+<td>자료 수신·암호화·임시 보관·앱 전달·삭제·남용 방지, 네트워크 보호. 활성 금융 항목은 최대 72시간 대기, 반영 성공 후 삭제 요청, 제공자의 복구용 암호문 백업 최대 30일. 미사용 우편함 메타데이터 30일 및 폐기 표시 30일. 제공자 인프라 메타데이터는 제공자의 계약·보관 정책에 따릅니다.</td>
+</tr>
+<tr>
+<td>거부·철회</td>
+<td>초기 설정 또는 설정의 별도 동의 체크를 하지 않으면 연결하지 않습니다. 설정에서 동의를 철회하고 폐기를 요청할 수 있습니다. 기본 기능에 불이익은 없습니다.</td>
+</tr>
+</table>
+<details>
+<summary>Cloudflare 처리 가능 국가·지역 상세</summary>
+<p>Cloudflare 공식 네트워크 전체 목록 기준(2026-12-30 조회; 국내 포함 133 국가·지역 중 국내 제외): 아랍에미리트(AE), 알바니아(AL), 아르메니아(AM), 앙골라(AO), 아르헨티나(AR), 오스트리아(AT), 오스트레일리아(AU), 아제르바이잔(AZ), 바베이도스(BB), 방글라데시(BD), 벨기에(BE), 부르키나파소(BF), 불가리아(BG), 바레인(BH), 브루나이(BN), 볼리비아(BO), 브라질(BR), 부탄(BT), 보츠와나(BW), 벨라루스(BY), 캐나다(CA), 콩고-킨샤사(CD), 스위스(CH), 코트디부아르(CI), 칠레(CL), 카메룬(CM), 중국(CN), 콜롬비아(CO), 코스타리카(CR), 키프로스(CY), 체코(CZ), 독일(DE), 지부티(DJ), 덴마크(DK), 도미니카 공화국(DO), 알제리(DZ), 에콰도르(EC), 에스토니아(EE), 이집트(EG), 스페인(ES), 에티오피아(ET), 핀란드(FI), 피지(FJ), 프랑스(FR), 영국(GB), 그레나다(GD), 조지아(GE), 가나(GH), 그리스(GR), 과테말라(GT), 괌(GU), 가이아나(GY), 홍콩(HK), 온두라스(HN), 크로아티아(HR), 헝가리(HU), 인도네시아(ID), 아일랜드(IE), 이스라엘(IL), 인도(IN), 이라크(IQ), 아이슬란드(IS), 이탈리아(IT), 자메이카(JM), 요르단(JO), 일본(JP), 케냐(KE), 키르기스스탄(KG), 캄보디아(KH), 쿠웨이트(KW), 카자흐스탄(KZ), 라오스(LA), 레바논(LB), 스리랑카(LK), 리투아니아(LT), 룩셈부르크(LU), 라트비아(LV), 몰도바(MD), 마다가스카르(MG), 북마케도니아(MK), 몽골(MN), 마카오(MO), 모리셔스(MU), 몰디브(MV), 멕시코(MX), 말레이시아(MY), 모잠비크(MZ), 나미비아(NA), 뉴칼레도니아(NC), 나이지리아(NG), 네덜란드(NL), 노르웨이(NO), 네팔(NP), 뉴질랜드(NZ), 오만(OM), 파나마(PA), 페루(PE), 프랑스령 폴리네시아(PF), 필리핀(PH), 파키스탄(PK), 폴란드(PL), 푸에르토리코(PR), 팔레스타인(PS), 포르투갈(PT), 파라과이(PY), 카타르(QA), 레위니옹(RE), 루마니아(RO), 세르비아(RS), 러시아(RU), 르완다(RW), 사우디아라비아(SA), 스웨덴(SE), 싱가포르(SG), 슬로베니아(SI), 슬로바키아(SK), 세네갈(SN), 수리남(SR), 태국(TH), 타지키스탄(TJ), 튀니지(TN), 튀르키예(TR), 트리니다드 토바고(TT), 대만(TW), 탄자니아(TZ), 우크라이나(UA), 우간다(UG), 미국(US), 베트남(VN), 남아프리카(ZA), 잠비아(ZM), 짐바브웨(ZW). 이는 전체 공급자 네트워크의 가능한 위치이며, 모든 지역에 금융 항목이 저장된다는 의미는 아닙니다. 실제 암호화된 우편함 저장·처리 관할은 미국으로 설정되어 있습니다. <a href="https://www.cloudflare.com/network/">공식 위치 목록</a> · <a href="https://www.cloudflare.com/trust-hub/south-korea-pipa/">한국 개인정보 보호 안내</a>.</p>
+<p>Cloudflare의 하위 처리업체 공식 목록 중 개발자 플랫폼 관련 Google LLC(유럽경제지역·미국·호주·인도), Oracle America Inc.(미국·유럽경제지역·영국·일본·호주·캐나다·싱가포르)와 Cloudflare 그룹의 지원 법인이 있을 수 있습니다. 실제 하위처리는 해당 제품의 계약상 허용 범위로 한정되며, 최신 목록은 <a href="https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/">공식 하위처리업체 목록</a>에서 확인할 수 있습니다.</p>
+</details>
+<p>운영자는 개인 금융정보를 광고·판매·광고주 제공에 이용하지 않습니다. 선택 우편함의 위탁 처리는 서비스 기능 제공 목적에 한정합니다. 법령에 따른 요청이 있을 경우 법적 요건에 따라 처리할 수 있습니다.</p>
 </section>
-
 <section id="s6">
-  <h2><span class="n">6</span>제3자 제공 · 위탁 · 광고</h2>
-  <ul>
-    <li>앱은 개인정보를 수집하지 않으므로, 이용자의 개인정보를 제3자에게 판매·제공·공유하지 않습니다.</li>
-    <li>이용자가 직접 입력한 API 키로 시세를 조회할 때 그 요청은 시세 제공자(공공데이터포털·Finnhub)로 곧바로 전송됩니다(개인정보가 아닌 종목 코드·티커와 키만). 1회용 우편함 릴레이는 Cloudflare Workers·KV 인프라를 사용합니다.</li>
-    <li><b>광고 · 사용 분석 · 추적 SDK 없음</b> — 이 앱에는 광고·사용 분석·추적 도구가 들어 있지 않습니다. 향후 광고·결제 등이 추가되면 이 방침을 개정해 먼저 알립니다.</li>
-  </ul>
+<h2>
+<span class="n">6</span>보관기간 및 파기</h2>
+<table>
+<tr>
+<th>정보</th>
+<th>보관 및 삭제</th>
+</tr>
+<tr>
+<td>기기 내 가계부</td>
+<td>이용자가 기록을 보관하는 동안. 개별 삭제·전체 비우기로 해당 기록 삭제; 앱 데이터 삭제 또는 앱 제거 시 해당 앱 내부 데이터 삭제. 이용자가 별도로 내보낸 파일은 직접 관리.</td>
+</tr>
+<tr>
+<td>우편함 금융 항목</td>
+<td>활성 데이터 최대 72시간(반영 후 삭제 또는 만료 처리). 만료 시 조회되지 않으며 정리 작업으로 삭제. 암호화된 재해복구 백업은 공급자의 복구 정책에 따라 최대 30일 잔존할 수 있으나 앱의 개인 복호화키는 서버에 보관되지 않습니다.</td>
+</tr>
+<tr>
+<td>우편함 관리 정보</td>
+<td>공개키, 송신 식별값·시각·최종 10분 남용 방지 카운터는 마지막 앱 연결 후 최대 30일; 폐기 표시도 최대 30일, 이후 만료 정리. 외부 AI 송신만으로는 사용 기간이 연장되지 않습니다. 복구용 백업의 잔존 기간은 공급자 정책을 따릅니다.</td>
+</tr>
+<tr>
+<td>문의 내용</td>
+<td>문의 해결 목적 달성 시 지체 없이 파기하고, 법령상 보관 의무 또는 분쟁 해결 필요성이 있는 경우 해당 기간만 보관합니다.</td>
+</tr>
+</table>
+<p>앱의 전체 비우기는 가계부 기록을 지우는 기능으로 모든 설정·외부 시스템·내보낸 파일까지 지우는 기능은 아닙니다. JSON/CSV/엑셀/이미지 내보내기는 이용자가 선택한 위치·앱에 저장합니다. 새 보안 우편함의 접속용 인증정보·동의 기록 및 시세 키는 JSON 백업에 포함되지 않습니다. 다른 기기에서 복원할 때 우편함을 다시 연결해 주세요.</p>
 </section>
-
 <section id="s7">
-  <h2><span class="n">7</span>이용자의 권리와 행사 방법</h2>
-  <ul>
-    <li>앱은 계정이 없고 서버에 저장되는 개인정보가 없으므로, 모든 데이터의 열람·수정·삭제는 기기 안에서 이용자가 직접 합니다.</li>
-    <li>설정에서 우편함 코드 <b>새로 발급</b>, 시세 API 키 <b>지우기</b>, 원격 규칙 <b>기본 규칙으로 되돌리기</b>, 데이터 <b>전체 비우기</b>를 언제든 실행할 수 있습니다. 우편함 코드를 새로 발급하면 이전 코드로 보낸 항목은 더 이상 꺼내지 않습니다.</li>
-    <li>백업·내보내기로 본인 데이터를 언제든 파일(JSON·CSV)로 받을 수 있습니다.</li>
-  </ul>
+<h2>
+<span class="n">7</span>이용자 권리와 행사 방법</h2>
+<p>개인정보 보호법에 따른 열람·정정·삭제·처리정지 및 동의 철회 권리를 행사할 수 있습니다. 앱에서 직접 장부 데이터를 열람·수정·삭제하고 백업할 수 있으며, 우편함에서는 동의 철회·대기 자료 삭제를 요청할 수 있습니다. 그 밖의 권리·문의는 <a href="mailto:kimbwoo21@gmail.com">kimbwoo21@gmail.com</a>으로 요청해 주세요. 관련 법령에 따른 기간 내 본인 확인 후 처리하고, 처리 결과 또는 제한 사유를 알려드립니다.</p>
+<p>권리 행사 이메일에 비밀번호·앱 전용 수신 인증값·개인키·실제 금융 내역·인증번호를 보내지 마십시오. 기기를 사용할 수 없으면 문의 내용에 상황만 알려주십시오. 기존 외부 AI 송신을 멈추는 것이 필요할 수 있습니다.</p>
+<p>개인정보 침해 상담 및 피해구제: 개인정보침해 신고센터(<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>, 국번 없이 118), 개인정보 분쟁조정위원회(<a href="https://www.kopico.go.kr">kopico.go.kr</a>).</p>
 </section>
-
 <section id="s8">
-  <h2><span class="n">8</span>아동의 개인정보</h2>
-  <p>앱은 아동(만 14세 미만)을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
+<h2>
+<span class="n">8</span>안전성 확보 조치</h2>
+<ul>
+<li>앱 전용 저장소, Android 자동 백업 제한, HTTPS 통신, 앱 잠금 선택 제공.</li>
+<li>송신과 조회·삭제 권한 분리, 서버 저장 금융 항목 암호화, 복호화키의 기기 내 암호화 저장.</li>
+<li>요청 크기·보관 수량·송신 횟수 제한, 만료 정리, 정상 처리 후 삭제. 앱 개발자용 요청 본문이나 인증값 기록·추적 기능은 사용하지 않습니다. 제공자 자체 인프라 메타데이터는 별도입니다.</li>
+</ul>
+<p>이 앱은 성인(만 18세 이상) 대상이며 아동을 대상으로 제공하거나 아동의 정보를 의도적으로 수집하지 않습니다. 중요한 변경이 발생하면 처리방침에 변경 내용 및 시행일을 게시하고, 새로운 동의가 필요한 경우 다시 동의를 받습니다.</p>
+<p>초기 개발 과정에서 운영자 개인용으로 사용하던 기존 우편함은 이 신규 공개판과 분리되어 있습니다. 이전 개인용 시험 설치본은 별도 KV 릴레이를 이용하며 기존 연결 코드는 조회·삭제에도 사용될 수 있습니다. 금융 항목은 최대 72시간 보관; 남용 방지 횟수는 660초, 금융값이 없는 사용 표시에는 자동 만료가 설정되어 있지 않습니다. 신규 공개판은 그 주소를 이용하지 않습니다.</p>
 </section>
-
-<section id="s9">
-  <h2><span class="n">9</span>방침의 변경</h2>
-  <p>법령·정책 변경이나 기능 추가로 이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다. 중요한 변경은 시행일 전에 이 페이지에서 공지합니다.</p>
-  <table>
-    <tr><th>버전</th><th>시행일</th><th>내용</th></tr>
-    <tr><td>v1.0.0</td><td>2026-12-29</td><td>권한 표에 앱 잠금 지문(<code>USE_BIOMETRIC</code>·<code>USE_FINGERPRINT</code>) 추가 · 문의처 이메일 게시</td></tr>
-    <tr><td>v1.0</td><td>2026-12-28</td><td>최초 게시 — Snappy 공개판 기준</td></tr>
-  </table>
-</section>
-
 <section id="en">
-  <h2><span class="n">EN</span>English Summary</h2>
-  <p><b>Snappy (com.bbang.autoledger, developer BBANG)</b> — Privacy Policy, effective December 28, 2026.</p>
-  <ul>
-    <li><b>No personal data is collected or permanently stored on any server.</b> All ledger data (payments, budgets, fixed expenses, assets, debts, stocks, Pay/cash balances, settings) stays in the app's local storage on the user's device. The only server-side storage is the optional one-time AI Relay mailbox described below, which expires within 72 hours.</li>
-    <li>With the user's explicit grant of <b>Notification Access (NotificationListenerService)</b>, the app reads <b>payment/card/Pay/bank notification alerts only</b> (including payment text alerts shown by messaging apps), parses them <b>on-device</b>, and never sends notification content anywhere.</li>
-    <li><b>No SMS permission</b> is requested. The only declared permissions are <code>INTERNET</code>, <code>USE_BIOMETRIC</code>, and <code>USE_FINGERPRINT</code> (Android 9 and below); the last two are used solely for the optional fingerprint app-lock unlock via the system <code>BiometricPrompt</code> — the app never reads or stores biometric data.</li>
-    <li>Network requests occur only for these optional features: (a) stock quotes via the user's own official API key (stored locally only, excluded from backups); (b) the one-time <b>AI Relay mailbox</b> (<code>https://autoledger-relay.bbang-ledger.workers.dev</code>) built into the app — the app checks it when it opens (default) and when the user taps Import now or Connection test; it keeps items for at most <b>72 hours</b> (TTL 259,200 s), <b>deletes each item immediately upon pickup</b>, and performs <b>no payload logging, analytics, or tracking</b>. This relay is the app's only AI-sync channel; the separate cloud inbox setting from earlier versions has been removed; (c) the built-in static remote rules file (<code>rules.json</code> on GitHub Pages, read-only, no personal data), fetched only when the user taps Refresh rules; (d) opening an external quote page on tap.</li>
-    <li><b>No ads, analytics, or tracking SDKs.</b> Uninstalling the app or using "Clear all" deletes all on-device data.</li>
-    <li>Contact: developer <b>BBANG</b> — see the Contact section below (Google Play store listing developer contact). The Korean version of this policy is the authoritative version.</li>
-  </ul>
+<h2>
+<span class="n">EN</span>English summary</h2>
+<p>Snappy is a personal ledger for adults. Ledger records and payment-alert parsing are primarily on-device, with no app account. Optional AI mailbox uses separate consent for processing and international transfers. The sender address is write-only; authenticated phone-only retrieval/deletion and app-owned decryption keys protect encrypted pending records. The server transiently processes plaintext before encryption, so this is not end-to-end encryption from the external AI. Active financial items expire after 72 hours or are deleted on successful processing. Provider recovery backups of encrypted records can remain up to 30 days. Mailbox metadata expires after inactivity, and revocation closes the old mailbox and requests deletion; retry is displayed if confirmation fails. Cloudflare, Inc. processes mailbox data, with durable storage and Durable Object processing configured for the United States; global network routing and provider metadata may involve other operating locations listed above. Direct stock requests and public config/notice/rules retrieval are separate. No advertising/tracking SDK is included. Rights and privacy inquiries: kimbwoo21@gmail.com. Do not send secrets or financial details by email.</p>
 </section>
-
 <section id="contact">
-  <h2><span class="n">✉</span>문의처</h2>
-  <ul>
-    <li><b>개발자</b>: BBANG</li>
-    <li><b>앱</b>: Snappy (<code>com.bbang.autoledger</code>)</li>
-    <li><b>문의</b>: <a href="mailto:kimbwoo21@gmail.com">kimbwoo21@gmail.com</a></li>
-    <li><b>Google Play</b>: <a href="https://play.google.com/store/apps/details?id=com.bbang.autoledger" target="_blank" rel="noopener">‘Snappy’ 앱 정보 페이지</a></li>
-  </ul>
-  <p style="font-size:12.5px;color:var(--faint)">개인정보 보호 및 앱 이용 관련 문의를 받고 있습니다. 시행일 2026-12-28 · 최종 업데이트 2026-12-29 (v1.0.0)</p>
-  <p><a class="btn ghost" href="index.html">사용 가이드로 돌아가기</a></p>
+<h2>
+<span class="n">✉</span>개인정보 보호 담당 및 문의</h2>
+<p>개발자 및 개인정보 보호 담당: BBANG(개인 서비스 운영자)<br>이메일: <a href="mailto:kimbwoo21@gmail.com">kimbwoo21@gmail.com</a>
+<br>앱: Snappy · com.bbang.autoledger</p>
+<p>
+<a class="btn ghost" href="index.html">사용 가이드로 돌아가기</a>
+</p>
 </section>
 </main>
-<footer>Snappy (공개판 · 정책 v1.0) · 패키지 com.bbang.autoledger · <a href="index.html">사용 가이드</a> · <a href="rules.json">원격 규칙 rules.json</a><br>이 페이지는 외부 스크립트·폰트·추적 없이 단일 HTML로 동작합니다.</footer>
+<footer>Snappy · 개인정보처리방침 · <a href="index.html">사용 가이드</a> · <a href="rules.json">원격 규칙</a>
+</footer>
 </body>
 </html>
